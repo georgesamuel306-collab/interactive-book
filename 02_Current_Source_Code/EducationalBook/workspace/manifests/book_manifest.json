@@ -1,0 +1,41 @@
+{
+  "project": "EducationalBook",
+  "engine_version": "1.0.0-phase1",
+  "phase": 1,
+  "mode": "read_only",
+  "generated_at": "2026-12-13T18:05:58+00:00",
+  "extraction_settings_hash": "03e9916902403b2c79b07318f3ec2cc69a6afb962bbb90cdd1b3f4873a74850b",
+  "documents": [
+    {
+      "doc_id": "DOC_001",
+      "filename": "مذكرة_خيمة_الاجتماع.docx",
+      "relative_path": "source/explanations/مذكرة_خيمة_الاجتماع.docx",
+      "document_type": "explanation",
+      "sha256": "9b39e0a82ddbb9b64b6e79b93ecbe56c477f42c05a2f94fe68270728547005e9",
+      "size_bytes": 40126,
+      "modified_at": "2026-12-13T18:05:57.673666+00:00",
+      "duplicate_of": null,
+      "validation_status": "valid",
+      "counts": {
+        "paragraphs": 15,
+        "headings": 22,
+        "lists": 39,
+        "tables": 10,
+        "images": 0,
+        "text_boxes": 0,
+        "equations": 0,
+        "unsupported": 0,
+        "page_breaks": 0,
+        "top_level_elements": 86
+      },
+      "extraction_status": "extracted",
+      "issues": {
+        "info": 0,
+        "warning": 0,
+        "error": 0,
+        "blocking": 0
+      },
+      "integrity_status": "pass"
+    }
+  ]
+}

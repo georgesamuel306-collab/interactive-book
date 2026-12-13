@@ -1,0 +1,113 @@
+{
+  "name": "Educational Textbook — Hybrid",
+  "version": "0.1.0",
+  "status": "approved_for_phase_2",
+  "note": "هذه القيم تُستخدم في المرحلة الثانية (التصميم). المرحلة الأولى لا تُطبّقها.",
+  "colors": {
+    "slate_blue": "#405D70",
+    "navy": "#173957",
+    "gold": "#D6B65D",
+    "burgundy": "#A64D61",
+    "paper": "#F3F3F0",
+    "text_primary": "#1F2A33",
+    "text_muted": "#5B6770",
+    "table_header_bg": "#173957",
+    "table_header_text": "#FFFFFF",
+    "table_zebra": "#EEF2F5",
+    "callout_gold_bg": "#FBF5E6",
+    "callout_blue_bg": "#EAF0F5",
+    "table_border": "#C9D2DA"
+  },
+  "typography": {
+    "arabic_family": "Tajawal",
+    "latin_family": "Tajawal",
+    "size_pt": {
+      "title_main": 30,
+      "title_chapter": 27,
+      "heading_1": 24,
+      "heading_2": 20,
+      "heading_3": 18,
+      "body": 15,
+      "quote": 16,
+      "table_body": 14,
+      "caption": 12
+    },
+    "line_spacing": 1.5,
+    "paragraph_spacing_after_pt": 8
+  },
+  "page": {
+    "size": "A4",
+    "margins_cm": {
+      "top": 2.5,
+      "bottom": 2.5,
+      "inside": 2.2,
+      "outside": 2.0
+    },
+    "direction": "rtl",
+    "header_footer": {
+      "header_text_source": "document_title",
+      "footer_page_numbers": true
+    }
+  },
+  "spacing": {
+    "unit_pt": 4,
+    "section_gap_pt": 24,
+    "block_gap_pt": 12
+  },
+  "components": {
+    "chapter_opener": {
+      "number_size_pt": 72,
+      "bg": "navy",
+      "text": "paper"
+    },
+    "learning_objectives": {
+      "style": "outlined_box",
+      "border": "gold"
+    },
+    "definitions": {
+      "style": "light_box",
+      "bg": "callout_blue_bg"
+    },
+    "scripture_quote": {
+      "style": "accent_bar",
+      "bar_color": "gold"
+    },
+    "important_note": {
+      "style": "callout",
+      "bg": "callout_gold_bg"
+    },
+    "spiritual_application": {
+      "style": "highlight_box",
+      "border": "burgundy"
+    },
+    "memorization_points": {
+      "style": "review_table"
+    },
+    "comparison": {
+      "style": "table"
+    }
+  },
+  "rules": {
+    "no_box_for_every_paragraph": true,
+    "use_visual_elements_only_when_useful": true,
+    "no_childish_style": true,
+    "no_decorative_images": true
+  },
+  "book_title": "منهج تعليمي",
+  "callout_rules": [
+    {
+      "prefixes": [
+        "ملاحظة",
+        "مهم",
+        "تنبيه"
+      ],
+      "style": "important"
+    },
+    {
+      "prefixes": [
+        "التطبيق الروحي"
+      ],
+      "style": "application"
+    }
+  ]
+}

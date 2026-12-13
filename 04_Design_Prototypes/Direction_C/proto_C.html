@@ -1,0 +1,97 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>خيمة الاجتماع — C</title><style>
+@page { size: 200mm 270mm; margin: 22mm 18mm 24mm 18mm;
+  @bottom-center { content: counter(page); font-family: Tajawal; font-size: 10pt; color: #7a8590; }
+}
+@page :first { margin: 0; @bottom-center { content: none; } }
+* { box-sizing: border-box; }
+html { direction: rtl; }
+body { font-family: Tajawal; font-size: 12.5pt; line-height: 1.95; margin: 0; }
+p { margin: 0 0 3.2mm; text-align: justify; }
+h1 { page-break-after: avoid; }
+h2 { page-break-after: avoid; }
+table { width: 100%; border-collapse: collapse; font-size: 10.5pt; line-height: 1.6; margin: 3mm 0 5mm;
+  page-break-inside: avoid; }
+th, td { padding: 2.2mm 2.4mm; text-align: right; vertical-align: top; }
+ul { margin: 0 0 3mm; padding-right: 6mm; }
+li { margin-bottom: 1.6mm; }
+.opener { page: opener; }
+main { display: block; }
+
+@page { @top-left { content: "خيمة الاجتماع"; font-size: 9pt; color: #1F5F5B; } }
+@page :first { @top-left { content: none; } }
+:root { --teal:#1F5F5B; --sea:#2A8C82; --sand:#F6EBD0; --coral:#E76F51; --gold:#E9C46A; --ink:#1D2B2E; }
+body { color: var(--ink); font-size: 12pt; line-height: 1.85; }
+.opener { height: 262mm; background: var(--teal); color:#fff; padding: 22mm 18mm 0; break-after: page; }
+.opener .tentbox { color: var(--gold); text-align: center; margin: 14mm 0 4mm; }
+.opener .tent { width: 60mm; height: auto; display: inline-block; }
+.opener .title { font-size: 34pt; text-align: center; margin: 10mm 0 3mm; }
+.opener .sub { text-align: center; color: var(--gold); font-size: 12.5pt; }
+.planwrap { position: relative; width: 100%; margin: 3mm 0 1mm; }
+.planwrap .planbg { width: 100%; display: block; }
+.planwrap .lbl { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; font-weight: 700;
+  font-size: 10.5pt; line-height: 1.25; text-align: center; color: #1F5F5B; }
+.planwrap .lbl.inner { color: #fff; font-size: 9.5pt; }
+.planwrap .lbl.inner2 { color: #1F5F5B; }
+.planwrap .lbl.zone { font-size: 11.5pt; }
+.planwrap .lbl.small { font-size: 9.5pt; font-weight: 400; }
+.tl { position: relative; height: 34mm; margin: 3mm 0 2mm; }
+.tl .tlline { position: absolute; top: 50%; left: 5%; right: 5%; height: 1.2mm; margin-top: -.6mm; background: #1F5F5B; }
+.tl .tlrow { position: relative; display: flex; justify-content: space-between; height: 100%; }
+.tl .stop { position: relative; width: 12%; height: 100%; }
+.tl .dot { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 4.4mm; height: 4.4mm;
+  border-radius: 50%; background: #2A8C82; border: .8mm solid #fff; }
+.tl .dot.end { background: #E76F51; }
+.tl .nm { position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; font-weight: 700;
+  font-size: 10.5pt; color: #1D2B2E; }
+.tl .nm.up { top: 0; } .tl .nm.down { bottom: 0; }
+h1 { font-size: 19pt; font-weight: 700; color:#fff; background: var(--teal); padding: 3.5mm 6mm; margin: 10mm -2mm 5mm;
+  border-radius: 0 0 0 0; position: relative; }
+h1 .badge { display:inline-block; background: var(--gold); color: var(--teal); border-radius: 2mm;
+  padding: 0 2.4mm; margin-left: 3mm; font-size: 14pt; line-height: 1.7; }
+h1.s1 { background: var(--sea); } h1.s2 { background: #3F7FB0; } h1.s3 { background: #B5523A; } h1.s0 { background: var(--teal); }
+h2 { font-size: 14pt; color: var(--teal); font-weight: 700; margin: 6mm 0 3mm; padding-right: 4mm;
+  border-right: 1.6mm solid var(--coral); }
+ul { list-style: square; }
+li::marker { color: var(--coral); }
+table { border: 0; }
+th { background: var(--sea); color:#fff; font-weight: 700; }
+tr:nth-child(odd) td { background: #FBF6EA; }
+.quote { background: var(--coral); color:#fff; border-radius: 2mm; padding: 4mm 6mm; margin: 5mm 0;
+  page-break-inside: avoid; }
+.quote .qlabel { font-weight: 700; color: var(--gold); margin-bottom: 1.5mm; }
+.quote p { margin: 0; font-size: 13.5pt; font-weight: 700; line-height: 1.85; }
+.terms { background: var(--sand); border-radius: 2mm; padding: 4mm 6mm; margin: 5mm 0; page-break-inside: avoid; }
+.terms .thead { font-weight:700; color: var(--teal); font-size: 13pt; margin-bottom: 1.5mm; }
+.terms .term { padding: .8mm 0; border-bottom: .2mm solid #E4D4A8; }
+.final { background: var(--gold); border-radius: 2mm; padding: 5mm 7mm; margin: 7mm 0; page-break-inside: avoid; }
+.final .qlabel { font-weight:700; color: var(--teal); font-size: 13pt; margin-bottom: 1.5mm; }
+.final p { margin: 0; color: var(--ink); }
+</style></head>
+<body class="theme-C"><section class="opener"><div class="tentbox"><svg viewBox="0 0 220 150" class="tent" aria-hidden="true">
+<polygon points="110,10 205,140 15,140" fill="currentColor" opacity=".18"/>
+<polygon points="110,10 205,140 110,140" fill="currentColor" opacity=".28"/>
+<polygon points="110,62 138,140 82,140" fill="currentColor" opacity=".75"/>
+<line x1="8" y1="140" x2="212" y2="140" stroke="currentColor" stroke-width="3"/>
+</svg></div><h1 class="title">خيمة الاجتماع</h1></section><main><div class="quote"><div class="qlabel">آية الدرس</div><p>«فَيَصْنَعُونَ لِي مَقْدِسًا لأَسْكُنَ فِي وَسَطِهِمْ. بِحَسَبِ جَمِيعِ مَا أَنَا أُرِيكَ مِنْ مِثَالِ الْمَسْكَنِ وَمِثَالِ جَمِيعِ آنِيَتِهِ، هكَذَا تَصْنَعُونَ» (خر ٢٥: ٨–٩)</p></div><p>ربنا قال لموسى يبني له خيمة يسكن فيها وسط شعبه. الخيمة دي كانت مكان العبادة في البرية، وكل حاجة فيها لها رمز للمسيح وللكنيسة. هنعرف غرضها وأسماءها وتفاصيلها لحد قدس الأقداس.</p><h2>الأهداف</h2><ul><li>هتعرف إيه الغرض من إنشاء خيمة الاجتماع.</li><li>هتفهم إن للخيمة أسماء كتير، وكلها بتشير للكنيسة في العهد الجديد: مسكن الله.</li><li>هتتعلم تفاصيل خيمة الاجتماع.</li></ul><div class="terms"><div class="thead">مصطلحات لازم تعرفها</div><div class="term">المحلة: معسكر بني إسرائيل في البرية.</div><div class="term">خشب السنط: نوع خشب كان متوفر في برية سيناء.</div><div class="term">الكفارة: تقديم دم ذبيحة علشان تتغفر الخطية.</div><div class="term">الكروب (الكاروب): ملاك.</div></div><h1 class="s1"><span class="badge">1</span>أولًا: ليه اتبنت خيمة الاجتماع؟</h1><ul><li>علشان تكون مسكن لله في وسط شعبه (خر ٢٥: ٨).</li><li>الخيمة بكل تفاصيلها كانت رمز للسيد المسيح، الله اللي ظهر في الجسد: «وَالْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا» (يو ١: ١٤).</li><li>ولما قال المسيح: «انْقُضُوا هذَا الْهَيْكَلَ، وَفِي ثَلاَثَةِ أَيَّامٍ أُقِيمُهُ» (يو ٢: ١٩)، ماكانش يقصد الهيكل اللي هو تطوير لخيمة الاجتماع، لكن هيكل جسده (يو ٢: ٢١).</li><li>وفي العهد الجديد الكنيسة هي مسكن الله. إحنا هيكل الله، وروح الله ساكن فينا (١كو ٣: ١٦).</li></ul><h1 class="s2"><span class="badge">2</span>ثانيًا: أسماء خيمة الاجتماع</h1><table><tr><th>الاسم</th><th>الشاهد</th><th>ملاحظة</th></tr><tr><td>خيمة الاجتماع</td><td>خر ٢٧: ٢١</td><td>الاسم الأشهر للخيمة</td></tr><tr><td>المسكن</td><td>خر ٢٦: ١</td><td>مكان سكن الله وسط شعبه</td></tr><tr><td>خيمة الشهادة</td><td>أع ٧: ٤٤</td><td>لأن أهم جزء فيها قدس الأقداس، وفيه تابوت العهد ولوحا الشهادة (الشريعة)</td></tr><tr><td>بيت الرب</td><td>خر ٣٤: ٢٦</td><td>بيت الله وسط شعبه</td></tr></table><p>الأسماء دي كلها بتشير لمسكن الله، وهي صورة للكنيسة في العهد الجديد.</p><h1 class="s3"><span class="badge">3</span>ثالثًا: معلومات عامة عن خيمة الاجتماع</h1><ul><li>أقيمت الخيمة في اليوم الأول من السنة التانية لخروجهم من مصر (خر ٤٠: ١٧). واشتغل الصناع فيها حوالي ٩ شهور (ده تقدير من الفرق بين خر ١٩: ١ وخر ٤٠: ١٧).</li><li>وهم مرتحلين كانت الخيمة بتتنصب في وسط المحلة، والكهنة واللاويون حواليها، والأسباط تلاتة من كل ناحية (عد ٢؛ ٣: ٢٣–٣٨).</li></ul><h2>رحلة الخيمة من سيناء للهيكل</h2><figure><div class="tl"><div class="tlline"></div><div class="tlrow"><div class="stop"><span class="nm up">سيناء</span><span class="dot end"></span></div><div class="stop"><span class="nm down">البرية</span><span class="dot "></span></div><div class="stop"><span class="nm up">الجلجال</span><span class="dot "></span></div><div class="stop"><span class="nm down">شيلوه</span><span class="dot "></span></div><div class="stop"><span class="nm up">نوب</span><span class="dot "></span></div><div class="stop"><span class="nm down">جبعون</span><span class="dot "></span></div><div class="stop"><span class="nm up">مدينة داود</span><span class="dot "></span></div><div class="stop"><span class="nm down">الهيكل</span><span class="dot end"></span></div></div></div></figure><table><tr><th>المكان</th><th>إيه اللي حصل</th><th>الشاهد</th></tr><tr><td>سيناء</td><td>أول مرة اتقامت فيها الخيمة</td><td>خر ٤٠: ١٧</td></tr><tr><td>البرية</td><td>فضلت بتتنقل معاهم حوالي ٤٠ سنة من مكان لمكان، لحد ما عبروا الأردن مع يشوع بن نون ودخلوا كنعان</td><td>يش ٣–٤</td></tr><tr><td>الجلجال</td><td>أول مكان نزلوا فيه بعد عبور الأردن. وبيقال إن الخيمة اتنصبت هناك</td><td>يش ٤: ١٩</td></tr><tr><td>شيلوه</td><td>اتنقلت لها لما اتقسمت الأرض، وفضلت حوالي ٣٠٠ سنة</td><td>يش ١٨: ١</td></tr><tr><td>نوب</td><td>مدينة الكهنة. وصلها داود وهو هارب من شاول، وأخيمالك الكاهن أعطاه من خبز التقدمة. وبعدها قتل شاول ٨٥ كاهن</td><td>١صم ٢١: ١–٩؛ ٢٢: ١٨</td></tr><tr><td>جبعون</td><td>كانت فيها أيام داود. وفي أول ملك سليمان راح لها وقدم ألف محرقة، وتراءى له الله في حلم: «ماذا أعطيك؟»</td><td>١أي ٢١: ٢٩؛ ٢أي ١: ٣؛ ١مل ٣: ٤</td></tr><tr><td>مدينة داود (صهيون)</td><td>داود أخذ حصن صهيون من اليبوسيين، ونصب خيمة جديدة للتابوت. وخيمة موسى فضلت في جبعون</td><td>٢صم ٥: ٦–٩؛ ٦: ١٧؛ ١أي ١٦: ٣٩</td></tr><tr><td>الهيكل</td><td>بناه سليمان على نمط الخيمة، وحجمه ضعف طولها وعرضها تقريبًا</td><td>١مل ٦: ٢</td></tr></table><h1 class="s0"><span class="badge">4</span>رابعًا: تفاصيل الخيمة في لمحة</h1><p>الخيمة فيها تلات أقسام. الدخول بيبدأ من الدار الخارجية، وبعدين القدس، وبعدين قدس الأقداس:</p><table><tr><th></th><th>الدار الخارجية</th><th>القدس</th><th>قدس الأقداس</th></tr><tr><td>فيه إيه</td><td>مذبح المحرقة والمرحضة</td><td>المنارة الذهبية، ومائدة خبز الوجوه، ومذبح البخور</td><td>تابوت العهد</td></tr><tr><td>مين بيدخله</td><td>عامة الشعب (لتقديم الذبائح) والكهنة</td><td>الكهنة كل يوم</td><td>رئيس الكهنة بس، مرة في السنة، في يوم الكفارة</td></tr></table><p>القدس بيمثل صحن الكنيسة دلوقتي، وقدس الأقداس بيمثل الهيكل.</p><figure><div class="planwrap"><svg viewBox="0 0 400 230" class="planbg" aria-hidden="true">
+<rect x="20" y="20" width="360" height="190" rx="4" fill="#F6EBD0" stroke="#1F5F5B" stroke-width="2"/>
+<rect x="378" y="92" width="6" height="46" fill="#1F5F5B"/>
+<rect x="60" y="80" width="170" height="70" fill="#CFE8E2" stroke="#1F5F5B" stroke-width="2"/>
+<rect x="60" y="80" width="57" height="70" fill="#2A8C82"/>
+<line x1="117" y1="80" x2="117" y2="150" stroke="#E76F51" stroke-width="3"/>
+<rect x="76" y="103" width="26" height="24" fill="#E9C46A" stroke="#7A5B12"/>
+<circle cx="150" cy="104" r="6" fill="#E76F51"/>
+<rect x="158" y="124" width="16" height="10" fill="#E76F51"/>
+<rect x="98" y="108" width="10" height="10" fill="#E76F51" transform="rotate(45 103 113)"/>
+<rect x="315" y="125" width="30" height="30" fill="#D65A31"/>
+<circle cx="285" cy="140" r="14" fill="#3F7FB0"/>
+<g font-family="Tajawal" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">
+<circle cx="330" cy="72" r="9" fill="#1F5F5B"/><text x="330" y="76">1</text>
+<circle cx="290" cy="110" r="9" fill="#1F5F5B"/><text x="290" y="114">2</text>
+<circle cx="150" cy="84" r="9" fill="#1F5F5B"/><text x="150" y="88">3</text>
+<circle cx="192" cy="134" r="9" fill="#1F5F5B"/><text x="192" y="138">4</text>
+<circle cx="128" cy="94" r="9" fill="#1F5F5B"/><text x="128" y="98">5</text>
+<circle cx="117" cy="62" r="9" fill="#E76F51"/><text x="117" y="66">6</text>
+<circle cx="89" cy="90" r="9" fill="#7A5B12"/><text x="89" y="94">7</text>
+</g>
+</svg><div class="lbl zone" style="left:28.75%;top:16.52%">الدار الخارجية</div><div class="lbl inner" style="left:22.00%;top:62.17%">قدس<br>الأقداس</div><div class="lbl inner2" style="left:43.75%;top:30.43%">القدس</div><div class="lbl small" style="left:90.00%;top:86.96%">المدخل</div></div><figcaption class="legend"><b>1</b> مذبح المحرقة · <b>2</b> المرحضة · <b>3</b> المنارة الذهبية · <b>4</b> مائدة خبز الوجوه · <b>5</b> مذبح البخور · <b>6</b> الحجاب · <b>7</b> تابوت العهد</figcaption></figure><h1 class="s1"><span class="badge">5</span>خامسًا: الدار الخارجية</h1><p>هي الفناء الخارجي للخيمة. كان مسموح لعامة الشعب يدخلوها علشان يقدموا الذبائح (لا ١: ٣)، لكن الدخول للقدس كان ممنوع عليهم ومقتصر على الكهنة. وفيها: مذبح المحرقة والمرحضة.</p><h2>١) مذبح المحرقة (خر ٢٧: ١–٨)</h2><ul><li>المذبح والذبيحة دايمًا بيرمزوا للمسيح المصلوب، وده أساس خلاص الخطاة. الصليب كان في فكر الله من الأزل، والذبائح كانت رموز له في العهد القديم، وإشارة لحمل الله الحقيقي اللي بدمه خلصنا وغفرت خطايانا.</li><li>مصنوع من خشب السنط مغشى بالنحاس، وبيشير للمسيح المتألم اللي احتمل نار الدينونة.</li><li>موجود في الدار الخارجية، يعني خارج قدس الأقداس. وده بيعلن إن الذبائح الحيوانية عاجزة عن إدخال الإنسان السماء، وبيرمز للمسيح اللي تألم خارج أورشليم (عب ١٣: ١٢).</li><li>أما مذبح العهد الجديد فبيتقام في وسط الهيكل، وبيعلن دخولنا السماء بدم يسوع المسيح اللي دُبح عننا.</li></ul><h2>٢) المرحضة (خر ٣٠: ١٧–٢١)</h2><ul><li>إناء كبير مصنوع من مرايا النساء، ممتلئ بالماء. الكهنة كانوا بيغسلوا فيه أيديهم وأرجلهم قبل ما يدخلوا القدس.</li><li>الكتاب المقدس ماكتبش مقياس المرحضة. والكنيسة بتشوف في ده إن نعمة الله اللي بتطهرنا غير محدودة، ومحبته بلا قياس.</li><li>المرحضة بترمز للمعمودية، باب الأسرار، اللي بتخلينا ندخل القدس ونمارس الأسرار، فنبقى هيكل للرب.</li><li>المذبح بيشير للدم، والمرحضة بتشير للماء، اللي نزلوا من جنب المسيح على الصليب (يو ١٩: ٣٤). الدم بيفدينا من الموت، والماء بيطهرنا من الخطية.</li></ul><h1 class="s2"><span class="badge">6</span>سادسًا: القدس</h1><p>القدس هو القسم الأول من المسكن (مبنى الخيمة). الكهنة كانوا بيدخلوه كل يوم لمباشرة العبادة. وفيه تلات حاجات: المنارة الذهبية، ومائدة خبز الوجوه، ومذبح البخور.</p><h2>١) المنارة الذهبية (خر ٢٥: ٣١–٤٠)</h2><ul><li>أول حاجة بنشوفها في القدس الضوء اللي طالع من المنارة الذهبية. كانت على يسار الداخل للخيمة.</li><li>كانت من ذهب نقي مطروق، يعني مش مصبوب في قالب. عملها صائغ ماهر بالمطرقة، والضربات نزلت على الذهب النقي واحدة بعد التانية. وده رمز للرب يسوع النور الحقيقي اللي تألم عننا. فالذهب المطروق بيشير للمسيح المتألم والممجد.</li><li>والكنيسة بتشوف في المنارة رمز للعذراء، وبتسميها «أم النور» في ثيؤطوكية الأحد.</li></ul><h2>٢) مائدة خبز الوجوه (خر ٢٥: ٢٣–٣٠)</h2><ul><li>بتشير لرعاية الرب يسوع لكنيسته، وهو بيطعم شعبه بجسده.</li><li>كانت قصاد المنارة، من خشب السنط مغشى بالذهب. والخشب والذهب مع بعض رمز للمسيح (ناسوته ولاهوته).</li><li>كان بيتحط عليها ١٢ رغيف بعدد الأسباط (لا ٢٤: ٥–٦). كده جسد المسيح كافي يشبع شعبه كله.</li><li>الكهنة كل سبت كانوا بياكلوا الأرغفة ويحطوا مكانها أرغفة جديدة (لا ٢٤: ٨–٩). وده إشارة للتناول باستمرار من جسد الرب يسوع، الخبز النازل من السماء، اللي اللي ياكل منه يحيا للأبد (يو ٦: ٥٠–٥١).</li><li>كان للمائدة حاجز (سور) ارتفاعه شبر حواليها، زي ذراع الرب اللي بتحرس شعبه وتحميهم من السقوط.</li></ul><h2>٣) مذبح البخور (خر ٣٠: ١–١٠)</h2><ul><li>كان من خشب السنط، مربع ومغشى بالذهب، وله أربعة قرون وإكليل من ذهب حواليه. وبيتحط قدام الحجاب اللي وراه تابوت العهد.</li><li>الكاهن كان بيوقد عليه البخور مرتين كل يوم، صباحًا ومساءً (خر ٣٠: ٧–٨). البخور رمز للصلاة، واتحسب ذبيحة:</li></ul><div class="quote"><div class="qlabel">مز ١٤١: ٢</div><p>«لِتَسْتَقِمْ صَلاَتِي كَالْبَخُورِ قُدَّامَكَ، وَلْيَكُنْ رَفْعُ يَدَيَّ كَذَبِيحَةٍ مَسَائِيَّةٍ».</p></div><h2>٤) الحجاب (خر ٢٦: ٣١–٣٣)</h2><ul><li>بيفصل بين القدس وقدس الأقداس، يعني بين الله القدوس والإنسان الخاطئ.</li><li>عليه رسم كروبيم (خر ٢٦: ٣١). والكنيسة بتفهم ده إنه تذكير بالكروب اللي كان معاه سيف من نار لحراسة طريق شجرة الحياة بعد ما اتطرد آدم من جنة عدن (تك ٣: ٢٤).</li><li>الحجاب ده انشق لحظة موت الرب يسوع على الصليب (مت ٢٧: ٥١)، وده بيعلن إن الطريق للسماء اتفتح بالفداء.</li></ul><h1 class="s3"><span class="badge">7</span>سابعًا: قدس الأقداس</h1><ul><li>هو القسم التاني من المسكن، وأقدس مكان في الخيمة.</li><li>مايدخلوش غير رئيس الكهنة، مرة واحدة في السنة في يوم الكفارة، ولازم يحمل معاه دم ذبيحة الكفارة (لا ١٦؛ عب ٩: ٧). وده بيشير للرب يسوع اللي صُلب مرة واحدة وقدم دمه كفارة عن خطايانا.</li><li>وفي كنيسة العهد الجديد الهيكل بيمثل قدس الأقداس.</li></ul><div class="quote"><div class="qlabel">عب ٩: ١٢</div><p>«وَلَيْسَ بِدَمِ تُيُوسٍ وَعُجُولٍ، بَلْ بِدَمِ نَفْسِهِ، دَخَلَ مَرَّةً وَاحِدَةً إِلَى الأَقْدَاسِ، فَوَجَدَ فِدَاءً أَبَدِيًّا».</p></div><h2>تابوت العهد (خر ٢٥: ١٠–٢٢)</h2><ul><li>مصنوع من خشب السنط مغشى بالذهب من جوه ومن برا، رمز للرب يسوع الإله المتجسد.</li><li>عليه غطاء من ذهب خالص من غير خشب، بيشير للمسيح في مجده بعد القيامة وإتمام الخلاص.</li><li>رئيس الكهنة كان بينضح دم الكفارة فوق الغطاء، والله بينظر للدم المرشوش فيرحم شعبه ومايحاسبهمش حسب الوصايا اللي جوه التابوت. عشان كده الغطاء اسمه «كرسي الرحمة».</li><li>على الغطاء كروبين باسطين أجنحتهم، ووجوههم ناحية الغطاء، كأنهم بيراقبوا بفرح دم الذبيحة. (ده تفسير الكنيسة.)</li><li>الكهنة واللاويون ماكانش مسموح لهم يحملوا التابوت على مركبة أو دابة، لكن على أكتافهم (عد ٧: ٩).</li><li>جوه التابوت: لوحا الشريعة اللي عليهم الوصايا العشر مكتوبين بإصبع الله، وقسط المن، وعصا هارون (عب ٩: ٤).</li></ul><h2>١) لوحا الشهادة</h2><p>هما اللوحين اللي عليهم الوصايا العشر، وكانت شرط العهد بين الله وشعبه. ووجودهم جوه التابوت إشارة للرب يسوع اللي حفظ الناموس كامل:</p><div class="quote"><div class="qlabel">مز ٤٠: ٨</div><p>«شَرِيعَتُكَ فِي وَسَطِ أَحْشَائِي».</p></div><h2>٢) عصا هارون</h2><p>بعد تمرد قورح وجماعته، دافع الله عن مركز موسى وهارون، وخلى عصا هارون تفرخ (عد ١٧: ٨). والكنيسة بتشوف فيها رمز للعذراء اللي ولدت المسيح وهي بتول من غير زواج.</p><h2>٣) قسط المن</h2><p>هو الوعاء الذهب اللي اتحفظ فيه المن. والمن هو الطعام اللي نزل من السماء لبني إسرائيل في البرية (خر ١٦). بيرمز للتناول من جسد الرب يسوع. والوعاء بيرمز للعذراء اللي حل في أحشائها المن السماوي ربنا يسوع المسيح، وكونه من ذهب إشارة لكرامتها وطهارتها.</p><h1 class="s0"><span class="badge">8</span>ثامنًا: تطبيق روحي</h1><p>الله عايز يسكن في وسطنا، والمسكن اللي عايزنا نبنيه له هو القداسة. وبكده كل واحد يقدر يبني لله خيمة جوه قلبه.</p><p>ويقول العلامة أوريجانوس إن النفس يكون فيها مذبح في وسط القلب، نقدم عليه ذبائح الصلاة ومحرقات الرحمة، ونقتل عليه كبرياءنا وغضبنا وشهواتنا. ولما النفس تقيم جوه قدس أقداس قلبها منارة تضيء من غير انقطاع.</p><h1 class="s1"><span class="badge">9</span>نقط للحفظ</h1><table><tr><th>القطعة</th><th>مكانها</th><th>ترمز لإيه</th></tr><tr><td>مذبح المحرقة</td><td>الدار الخارجية</td><td>المسيح المصلوب</td></tr><tr><td>المرحضة</td><td>الدار الخارجية</td><td>المعمودية، والماء اللي نزل من جنب المسيح</td></tr><tr><td>المنارة الذهبية</td><td>القدس</td><td>المسيح النور الحقيقي. والكنيسة بتشوفها رمز للعذراء</td></tr><tr><td>مائدة خبز الوجوه</td><td>القدس</td><td>التناول من جسد الرب</td></tr><tr><td>مذبح البخور</td><td>القدس</td><td>الصلاة</td></tr><tr><td>الحجاب</td><td>بين القدس وقدس الأقداس</td><td>الفصل بين الله والإنسان، وانشق بالصليب</td></tr><tr><td>تابوت العهد وغطاؤه</td><td>قدس الأقداس</td><td>المسيح الإله المتجسد، وكرسي الرحمة</td></tr><tr><td>لوحا الشهادة</td><td>جوه التابوت</td><td>المسيح اللي حفظ الناموس كامل</td></tr><tr><td>عصا هارون</td><td>جوه التابوت</td><td>العذراء</td></tr><tr><td>قسط المن</td><td>جوه التابوت</td><td>التناول من جسد الرب، والوعاء رمز للعذراء</td></tr></table><div class="final"><div class="qlabel">الرسالة اللي نخرج بيها</div><p>الخيمة كانت مسكن الله وسط شعبه، وكل قطعة فيها صورة للمسيح وكنيسته. وبالدم والماء بنقدر ندخل لقدس الأقداس، وبالقداسة نبني لله مسكن في قلوبنا.</p></div></main></body></html>

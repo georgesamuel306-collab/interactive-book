@@ -1,0 +1,16 @@
+{
+  "note": "أسماء الملفات وحدها ليست مصدر الثقة في الربط. أي ربط غير مؤكد يبقى pending_review حتى يؤكده صاحب المشروع.",
+  "chapters": [
+    {
+      "chapter_id": "CH01",
+      "title": "خيمة الاجتماع (مثال توضيحي — يُعدَّل حسب المنهج)",
+      "explanation_files": ["01_Introduction.docx"],
+      "question_files": [],
+      "mapping_status": "pending_review"
+    }
+  ],
+  "unassigned_files": {
+    "explanations": [],
+    "questions": []
+  }
+}

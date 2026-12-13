@@ -1,0 +1,39 @@
+[extract] DOC_001 01_Sample.docx
+[extract] DOC_002 broken.docx
+تم استخراج 2 ملف.
+✔ 01_Sample.docx: text_match=pass, order_match=pass, table_match=pass, media_match=pass
+✖ broken.docx: text_match=skipped, order_match=skipped, table_match=skipped, media_match=skipped
+النتيجة: توجد فحوص فاشلة — راجع integrity_report.json
+✔ DOC_001_01_Sample.docx  نص مطابق=True  جداول=2  PDF=نعم
+✔ Book_Complete.docx  نص مطابق=True  جداول=2  PDF=نعم
+تم استبعاد مذكرات لم تجتز الفحص: broken.docx
+test_outputs_created (test_design.DesignTests.test_outputs_created) ... ok
+test_pdf_rendered (test_design.DesignTests.test_pdf_rendered) ... ok
+test_rtl_and_tables_in_output (test_design.DesignTests.test_rtl_and_tables_in_output) ... ok
+test_source_still_untouched_by_design (test_design.DesignTests.test_source_still_untouched_by_design) ... ok
+test_text_preserved (test_design.DesignTests.test_text_preserved) ... ok
+test_unverified_document_excluded (test_design.DesignTests.test_unverified_document_excluded) ... ok
+[extract] DOC_001 01_Sample.docx
+[extract] DOC_002 broken.docx
+تم استخراج 2 ملف.
+✔ 01_Sample.docx: text_match=pass, order_match=pass, table_match=pass, media_match=pass
+✖ broken.docx: text_match=skipped, order_match=skipped, table_match=skipped, media_match=skipped
+النتيجة: توجد فحوص فاشلة — راجع integrity_report.json
+تم إنشاء التقرير: /tmp/edbook_z35b9xqp/reports/extraction_report.html
+test_broken_file_marked_and_overall_fails (test_pipeline.PipelineTests.test_broken_file_marked_and_overall_fails) ... ok
+test_element_types_present (test_pipeline.PipelineTests.test_element_types_present) ... ok
+test_first_element_is_heading_in_order (test_pipeline.PipelineTests.test_first_element_is_heading_in_order) ... ok
+test_html_report_written (test_pipeline.PipelineTests.test_html_report_written) ... ok
+test_image_catalogued_inside_workspace (test_pipeline.PipelineTests.test_image_catalogued_inside_workspace) ... ok
+test_integrity_all_pass_for_sample (test_pipeline.PipelineTests.test_integrity_all_pass_for_sample) ... ok
+test_list_kinds (test_pipeline.PipelineTests.test_list_kinds) ... ok
+test_merged_cell_span (test_pipeline.PipelineTests.test_merged_cell_span) ... ok
+test_source_untouched (test_pipeline.PipelineTests.test_source_untouched) ... ok
+test_temp_files_ignored (test_pipeline.PipelineTests.test_temp_files_ignored) ... ok
+test_visual_heading_only_suggested (test_pipeline.PipelineTests.test_visual_heading_only_suggested) ... ok
+test_writes_into_source_are_refused (test_pipeline.PipelineTests.test_writes_into_source_are_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.484s
+
+OK

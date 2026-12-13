@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-13T18:05:58+00:00",
+  "all_passed": true,
+  "documents": [
+    {
+      "doc_id": "DOC_001",
+      "checks": {
+        "text_match": "pass",
+        "order_match": "pass",
+        "table_match": "pass",
+        "media_match": "pass"
+      },
+      "counts": {
+        "source_text_chars": 7334,
+        "extracted_text_chars": 7334,
+        "source_tables": 10,
+        "extracted_tables": 10,
+        "source_cells": 99,
+        "extracted_cells": 99,
+        "source_images": 0,
+        "extracted_images": 0
+      },
+      "issues": [],
+      "filename": "مذكرة_خيمة_الاجتماع.docx",
+      "source_file_unchanged": true
+    }
+  ]
+}

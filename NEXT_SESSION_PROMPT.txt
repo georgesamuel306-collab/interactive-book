@@ -1,0 +1,78 @@
+You are continuing an existing project from a handoff package, not starting
+fresh. A ZIP named EducationalBook_Handoff_2026-12-13.zip has been uploaded
+to this conversation. Before doing anything else:
+
+1. Unzip it and read, in this order: START_HERE.md, then PROJECT_STATUS.md
+   in full. Both are inside the EducationalBook_Handoff folder.
+
+2. Do not take the written reports on faith. Independently verify the most
+   important claims by actually opening/rendering the files yourself:
+   - Open the three prototype PDFs in 04_Design_Prototypes/Direction_A,
+     _B, _C and look at every page, not just page 1.
+   - Confirm whether the "known open defects" listed in PROJECT_STATUS.md
+     section 5 (clipped tent illustration in Directions A and C; an Amiri
+     letter-spacing gap in Direction B's title; a label position in
+     Direction C's floor plan) are actually still present, since the
+     previous session applied fixes but never re-rendered to confirm them.
+   - Run the Phase 2 engine (02_Current_Source_Code/EducationalBook) and
+     confirm the unit tests and the extraction/design reports still behave
+     as PROJECT_STATUS.md describes.
+   - Check 03_Original_Content/Lessons/MISSING_LESSONS.md and confirm for
+     yourself which lesson source files are actually present versus
+     missing before assuming anything about the ten-lesson book.
+
+3. Do not repeat already-completed research or rebuild already-working
+   components from scratch. Specifically do not: re-derive the RTL/bidi
+   alignment finding, the list-numbering fix, the source-layout-table
+   detection, or the WeasyPrint-SVG-Arabic-text bug — these are documented
+   as verified findings in PROJECT_STATUS.md section 6, with before/after
+   evidence in the package. Build on them.
+
+4. The immediate next tasks, in order, are:
+   a. Finish inspecting Direction A, B, and C at high resolution (interior
+      pages, not just openers) and fix/confirm the known defects.
+   b. Build the structured reference-analysis evidence table the project
+      owner asked for (PDF page number, screenshot/crop, design feature
+      observed, why it works, how it could adapt to our book, and its
+      likely effect on engagement/readability/page economy) for both
+      reference PDFs: Pages_from_Science_Prep1_T1.pdf (primary visual/
+      educational benchmark) and maeayir_tasmim_kitab_allughat_alearabiat_almadrasii.pdf
+      (Arabic design standards — read it from the rendered page images in
+      05_Research_and_Analysis/Arabic_Standards_Pages/, not via pdftotext,
+      which garbles this document's Arabic text layer).
+   c. Produce an evidence-based recommendation among Directions A, B, and
+      C (or a synthesis of them), backed by rendered pages the project
+      owner can actually see, not by written description alone.
+   d. Only after that recommendation is made and approved, port the
+      chosen direction into the reusable Python publishing engine under
+      02_Current_Source_Code/EducationalBook/engine/. Explicitly decide,
+      and state your decision, whether the production output pipeline is
+      the existing python-docx/LibreOffice DOCX path, the WeasyPrint HTML/
+      PDF path used for the prototypes, or both — and what is lost or
+      gained either way (in particular: DOCX editability vs. visual
+      fidelity).
+
+5. Constraints that apply throughout, with no exceptions:
+   - Never alter the meaning, wording, or content of the source lesson
+     material. You may restructure its visual presentation, not its
+     words. Flag any new educational content (activities, questions,
+     explanations) as a separate recommendation; never insert invented
+     content into the book itself without explicit approval.
+   - All Arabic text must be correctly right-to-left: paragraph direction,
+     list/bullet direction, table column order, and mixed Arabic/English
+     runs. Verify this by rendering and looking at actual pages — do not
+     assume a `bidi` or `rtl` property alone proves correctness, and
+     remember the counter-intuitive finding that in a bidi paragraph
+     `jc="left"` is the visual right side, not the visual left.
+   - The nine missing lesson DOCX files must be requested from the project
+     owner. Do not invent, reconstruct, or summarize them.
+   - The deliverable is a genuinely beautiful, engaging, compact book for
+     boys aged 12–15 — benchmarked against the Science textbook reference
+     — not merely a Word document that is technically valid and RTL-correct.
+     Do not mistake fixing formatting bugs for completing the design task.
+   - Preserve the handoff package's original files exactly as described in
+     START_HERE.md section 8. Keep working on copies.
+
+Acknowledge that you have read START_HERE.md and PROJECT_STATUS.md, state
+what you independently verified and what you found (matching or differing
+from the written reports), and then proceed with task 4(a) above.

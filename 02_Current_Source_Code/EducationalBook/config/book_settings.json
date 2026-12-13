@@ -1,0 +1,57 @@
+{
+  "project": "EducationalBook",
+  "engine_version": "1.0.0-phase1",
+  "phase": 1,
+  "mode": "read_only",
+  "language_primary": "ar",
+  "language_secondary": "en",
+  "default_direction": "rtl",
+  "paths": {
+    "source_explanations": "source/explanations",
+    "source_questions": "source/questions",
+    "source_assets": "source/assets",
+    "workspace": "workspace",
+    "manifests": "workspace/manifests",
+    "extracted": "workspace/extracted",
+    "reports": "reports",
+    "output_docx": "output/DOCX",
+    "output_pdf": "output/PDF"
+  },
+  "scanner": {
+    "recursive": true,
+    "extensions": [".docx"],
+    "ignore_prefixes": ["~$"],
+    "compute_sha256": true,
+    "detect_duplicates": true
+  },
+  "extraction": {
+    "preserve_element_order": true,
+    "extract_text_runs": true,
+    "extract_tables": true,
+    "extract_images": true,
+    "extract_lists": true,
+    "extract_headers_footers": true,
+    "copy_assets_not_modify": true
+  },
+  "heading_detection": {
+    "use_word_styles": true,
+    "use_visual_heuristics": true,
+    "visual_min_size_pt": 18,
+    "visual_requires_bold": true,
+    "auto_accept_visual_headings": false,
+    "review_below_confidence": "medium"
+  },
+  "page_estimate": {
+    "source": "document_settings_only",
+    "final_count_requires_render_engine": true
+  },
+  "severity_levels": ["info", "warning", "error", "blocking"],
+  "blocking_stops_document_approval": true,
+  "integrity": {
+    "compare_text_per_element": true,
+    "compare_element_order": true,
+    "compare_table_cells": true,
+    "compare_media_hashes": true,
+    "source_hash_must_match": true
+  }
+}

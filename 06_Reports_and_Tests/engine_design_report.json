@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-13T18:08:19+00:00",
+  "all_passed": true,
+  "skipped_not_verified": [],
+  "outputs": [
+    {
+      "output": "DOC_001_مذكرة_خيمة_الاجتماع",
+      "docx": "output/DOCX/DOC_001_مذكرة_خيمة_الاجتماع.docx",
+      "pdf": "output/PDF/DOC_001_مذكرة_خيمة_الاجتماع.pdf",
+      "pdf_message": null,
+      "build": {
+        "placeholders": 0,
+        "missing_assets": 0
+      },
+      "qa": {
+        "text_match": true,
+        "source_chars": 7334,
+        "output_chars": 7334,
+        "placeholders": 0,
+        "tables_in_output": 11,
+        "first_difference": null
+      }
+    },
+    {
+      "output": "Book_Complete",
+      "docx": "output/DOCX/Book_Complete.docx",
+      "pdf": "output/PDF/Book_Complete.pdf",
+      "pdf_message": null,
+      "build": {
+        "placeholders": 0,
+        "missing_assets": 0
+      },
+      "qa": {
+        "text_match": true,
+        "source_chars": 7334,
+        "output_chars": 7334,
+        "placeholders": 0,
+        "tables_in_output": 11,
+        "first_difference": null
+      }
+    }
+  ]
+}

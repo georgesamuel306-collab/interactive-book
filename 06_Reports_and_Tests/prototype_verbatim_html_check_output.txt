@@ -1,0 +1,3 @@
+A verbatim source strings: 173 missing from HTML: 0 []
+B verbatim source strings: 173 missing from HTML: 0 []
+C verbatim source strings: 173 missing from HTML: 0 []
